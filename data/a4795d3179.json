@@ -1,13 +1,13 @@
 {
   "name": "Lorraine",
   "window": {
-    "start": "28 novembre 2025",
-    "end": "28 novembre 2026"
+    "start": "29 novembre 2025",
+    "end": "29 novembre 2026"
   },
   "stats": {
-    "visites_total": 11,
-    "etabs_uniques": 11,
-    "economies_chf": 1047
+    "visites_total": 12,
+    "etabs_uniques": 12,
+    "economies_chf": 1167
   },
   "visites": [
     {
@@ -108,6 +108,15 @@
       "canton": "Vaud",
       "visit_date_fr": "16 novembre 2026",
       "saving_chf": 85
+    },
+    {
+      "etab_name": "Maison B",
+      "etab_slug": "maison-b",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/maison-b.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/maison-b/",
+      "canton": null,
+      "visit_date_fr": "28 novembre 2026",
+      "saving_chf": 120
     }
   ]
 }
