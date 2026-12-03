@@ -1,13 +1,13 @@
 {
   "name": "Jovana",
   "window": {
-    "start": "2 décembre 2025",
-    "end": "2 décembre 2026"
+    "start": "3 décembre 2025",
+    "end": "3 décembre 2026"
   },
   "stats": {
-    "visites_total": 2,
-    "etabs_uniques": 2,
-    "economies_chf": 145
+    "visites_total": 3,
+    "etabs_uniques": 3,
+    "economies_chf": 235
   },
   "visites": [
     {
@@ -27,6 +27,15 @@
       "canton": "Genève",
       "visit_date_fr": "26 novembre 2026",
       "saving_chf": 80
+    },
+    {
+      "etab_name": "Hôtel Intercontinental Spa 5 Mondes",
+      "etab_slug": "hotel-intercontinental-spa-5-mondes",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/hotel-intercontinental-spa-5-mondes.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/hotel-intercontinental-spa-5-mondes/",
+      "canton": "Genève",
+      "visit_date_fr": "2 décembre 2026",
+      "saving_chf": 90
     }
   ]
 }
