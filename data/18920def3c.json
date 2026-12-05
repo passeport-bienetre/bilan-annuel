@@ -1,13 +1,13 @@
 {
   "name": "Mariam",
   "window": {
-    "start": "4 décembre 2025",
-    "end": "4 décembre 2026"
+    "start": "5 décembre 2025",
+    "end": "5 décembre 2026"
   },
   "stats": {
-    "visites_total": 2,
-    "etabs_uniques": 2,
-    "economies_chf": 155
+    "visites_total": 3,
+    "etabs_uniques": 3,
+    "economies_chf": 220
   },
   "visites": [
     {
@@ -27,6 +27,15 @@
       "canton": null,
       "visit_date_fr": "19 novembre 2026",
       "saving_chf": 75
+    },
+    {
+      "etab_name": "Nail Café",
+      "etab_slug": "nail-cafe",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/nail-cafe.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/nail-cafe/",
+      "canton": "Vaud",
+      "visit_date_fr": "4 décembre 2026",
+      "saving_chf": 65
     }
   ]
 }

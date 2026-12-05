@@ -1,13 +1,13 @@
 {
   "name": "Cécile",
   "window": {
-    "start": "4 décembre 2025",
-    "end": "4 décembre 2026"
+    "start": "5 décembre 2025",
+    "end": "5 décembre 2026"
   },
   "stats": {
-    "visites_total": 2,
-    "etabs_uniques": 2,
-    "economies_chf": 201
+    "visites_total": 3,
+    "etabs_uniques": 3,
+    "economies_chf": 311
   },
   "visites": [
     {
@@ -27,6 +27,15 @@
       "canton": "Vaud",
       "visit_date_fr": "15 avril 2026",
       "saving_chf": 121
+    },
+    {
+      "etab_name": "Grand Hôtel du Lac",
+      "etab_slug": "grand-hotel-du-lac",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/grand-hotel-du-lac.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/grand-hotel-du-lac/",
+      "canton": "Vaud",
+      "visit_date_fr": "4 décembre 2026",
+      "saving_chf": 110
     }
   ]
 }
