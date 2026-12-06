@@ -1,0 +1,23 @@
+{
+  "name": "Caroline",
+  "window": {
+    "start": "6 décembre 2025",
+    "end": "6 décembre 2026"
+  },
+  "stats": {
+    "visites_total": 1,
+    "etabs_uniques": 1,
+    "economies_chf": 65
+  },
+  "visites": [
+    {
+      "etab_name": "Fjacco Coiffure",
+      "etab_slug": "fjacco-coiffure",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/fjacco-coiffure.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/fjacco-coiffure/",
+      "canton": "Fribourg",
+      "visit_date_fr": "7 janvier 2026",
+      "saving_chf": 65
+    }
+  ]
+}
