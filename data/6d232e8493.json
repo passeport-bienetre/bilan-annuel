@@ -1,0 +1,59 @@
+{
+  "name": "Ziwei",
+  "window": {
+    "start": "8 décembre 2025",
+    "end": "8 décembre 2026"
+  },
+  "stats": {
+    "visites_total": 5,
+    "etabs_uniques": 5,
+    "economies_chf": 423
+  },
+  "visites": [
+    {
+      "etab_name": "NUTRITION BY AURELIA",
+      "etab_slug": "nutrition-by-aurelia",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/nutrition-by-aurelia.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/nutrition-by-aurelia/",
+      "canton": "Vaud",
+      "visit_date_fr": "12 janvier 2026",
+      "saving_chf": 80
+    },
+    {
+      "etab_name": "Institut Guinot",
+      "etab_slug": "institut-guinot-2",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-guinot-2.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/institut-guinot-2/",
+      "canton": "Vaud",
+      "visit_date_fr": "14 janvier 2026",
+      "saving_chf": 115
+    },
+    {
+      "etab_name": "Centre de bien-être J&J",
+      "etab_slug": "centre-de-bien-etre-jj",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/centre-de-bien-etre-jj.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/centre-de-bien-etre-jj/",
+      "canton": null,
+      "visit_date_fr": "1 mai 2026",
+      "saving_chf": 70
+    },
+    {
+      "etab_name": "KASA AMO",
+      "etab_slug": "kasa-amo",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/kasa-amo.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/kasa-amo/",
+      "canton": "Vaud",
+      "visit_date_fr": "10 juillet 2026",
+      "saving_chf": 85
+    },
+    {
+      "etab_name": "Institut Sirène",
+      "etab_slug": "institut-sirene",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-sirene.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/institut-sirene/",
+      "canton": "Vaud",
+      "visit_date_fr": "24 septembre 2026",
+      "saving_chf": 73
+    }
+  ]
+}
