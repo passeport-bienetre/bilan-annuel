@@ -1,0 +1,23 @@
+{
+  "name": "Jenny",
+  "window": {
+    "start": "9 décembre 2025",
+    "end": "9 décembre 2026"
+  },
+  "stats": {
+    "visites_total": 1,
+    "etabs_uniques": 1,
+    "economies_chf": 70
+  },
+  "visites": [
+    {
+      "etab_name": "COMME SUR UN NUAGE",
+      "etab_slug": "comme-sur-un-nuage",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/comme-sur-un-nuage.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/comme-sur-un-nuage/",
+      "canton": "Neuchâtel",
+      "visit_date_fr": "8 décembre 2026",
+      "saving_chf": 70
+    }
+  ]
+}

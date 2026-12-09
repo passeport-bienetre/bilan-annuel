@@ -1,13 +1,13 @@
 {
   "name": "Janaïne",
   "window": {
-    "start": "8 décembre 2025",
-    "end": "8 décembre 2026"
+    "start": "9 décembre 2025",
+    "end": "9 décembre 2026"
   },
   "stats": {
-    "visites_total": 1,
-    "etabs_uniques": 1,
-    "economies_chf": 45
+    "visites_total": 2,
+    "etabs_uniques": 2,
+    "economies_chf": 130
   },
   "visites": [
     {
@@ -18,6 +18,15 @@
       "canton": "Valais",
       "visit_date_fr": "12 juin 2026",
       "saving_chf": 45
+    },
+    {
+      "etab_name": "KASA AMO",
+      "etab_slug": "kasa-amo",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/kasa-amo.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/kasa-amo/",
+      "canton": "Vaud",
+      "visit_date_fr": "8 décembre 2026",
+      "saving_chf": 85
     }
   ]
 }
