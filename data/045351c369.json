@@ -1,13 +1,13 @@
 {
   "name": "Ludmila",
   "window": {
-    "start": "11 décembre 2025",
-    "end": "11 décembre 2026"
+    "start": "12 décembre 2025",
+    "end": "12 décembre 2026"
   },
   "stats": {
-    "visites_total": 1,
-    "etabs_uniques": 1,
-    "economies_chf": 160
+    "visites_total": 2,
+    "etabs_uniques": 2,
+    "economies_chf": 290
   },
   "visites": [
     {
@@ -18,6 +18,15 @@
       "canton": "Vaud",
       "visit_date_fr": "11 janvier 2026",
       "saving_chf": 160
+    },
+    {
+      "etab_name": "Lausanne Palace & Spa",
+      "etab_slug": "lausanne-palace-spa",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/lausanne-palace-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/lausanne-palace-spa/",
+      "canton": "Vaud",
+      "visit_date_fr": "11 décembre 2026",
+      "saving_chf": 130
     }
   ]
 }
