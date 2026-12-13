@@ -1,13 +1,13 @@
 {
   "name": "Marie-Eve",
   "window": {
-    "start": "12 décembre 2025",
-    "end": "12 décembre 2026"
+    "start": "13 décembre 2025",
+    "end": "13 décembre 2026"
   },
   "stats": {
-    "visites_total": 1,
-    "etabs_uniques": 1,
-    "economies_chf": 73
+    "visites_total": 2,
+    "etabs_uniques": 2,
+    "economies_chf": 143
   },
   "visites": [
     {
@@ -18,6 +18,15 @@
       "canton": "Vaud",
       "visit_date_fr": "10 décembre 2026",
       "saving_chf": 73
+    },
+    {
+      "etab_name": "Tempête de Calme",
+      "etab_slug": "tempete-de-calme",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/tempete-de-calme.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/tempete-de-calme/",
+      "canton": "Vaud",
+      "visit_date_fr": "12 décembre 2026",
+      "saving_chf": 70
     }
   ]
 }
