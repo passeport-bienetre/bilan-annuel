@@ -1,13 +1,13 @@
 {
   "name": "Angelina",
   "window": {
-    "start": "14 décembre 2025",
-    "end": "14 décembre 2026"
+    "start": "15 décembre 2025",
+    "end": "15 décembre 2026"
   },
   "stats": {
-    "visites_total": 2,
+    "visites_total": 3,
     "etabs_uniques": 2,
-    "economies_chf": 148
+    "economies_chf": 228
   },
   "visites": [
     {
@@ -17,7 +17,7 @@
       "etab_url_public": "https://www.bodypass.ch/etablissements/le-centre-geneve-by-charline/",
       "canton": "Genève",
       "visit_date_fr": "12 août 2026",
-      "saving_chf": 80
+      "saving_chf": 160
     },
     {
       "etab_name": "SAKURA LAB",
