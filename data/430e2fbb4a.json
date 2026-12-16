@@ -1,13 +1,13 @@
 {
   "name": "Elisa",
   "window": {
-    "start": "15 décembre 2025",
-    "end": "15 décembre 2026"
+    "start": "16 décembre 2025",
+    "end": "16 décembre 2026"
   },
   "stats": {
-    "visites_total": 5,
-    "etabs_uniques": 5,
-    "economies_chf": 440
+    "visites_total": 6,
+    "etabs_uniques": 6,
+    "economies_chf": 560
   },
   "visites": [
     {
@@ -54,6 +54,15 @@
       "canton": "Vaud",
       "visit_date_fr": "30 novembre 2026",
       "saving_chf": 125
+    },
+    {
+      "etab_name": "Royal Savoy Hôtel & Spa",
+      "etab_slug": "royal-savoy-hotel-spa",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/royal-savoy-hotel-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/royal-savoy-hotel-spa/",
+      "canton": "Vaud",
+      "visit_date_fr": "15 décembre 2026",
+      "saving_chf": 120
     }
   ]
 }
