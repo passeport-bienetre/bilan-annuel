@@ -1,13 +1,13 @@
 {
   "name": "Isabelle",
   "window": {
-    "start": "16 décembre 2025",
-    "end": "16 décembre 2026"
+    "start": "17 décembre 2025",
+    "end": "17 décembre 2026"
   },
   "stats": {
-    "visites_total": 1,
-    "etabs_uniques": 1,
-    "economies_chf": 120
+    "visites_total": 2,
+    "etabs_uniques": 2,
+    "economies_chf": 210
   },
   "visites": [
     {
@@ -18,6 +18,15 @@
       "canton": "Vaud",
       "visit_date_fr": "9 avril 2026",
       "saving_chf": 120
+    },
+    {
+      "etab_name": "Hôtel de Rougemont & Spa",
+      "etab_slug": "hotel-de-rougemont-spa",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/hotel-de-rougemont-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/hotel-de-rougemont-spa/",
+      "canton": "Berne",
+      "visit_date_fr": "16 décembre 2026",
+      "saving_chf": 90
     }
   ]
 }

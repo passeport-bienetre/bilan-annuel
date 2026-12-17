@@ -1,13 +1,13 @@
 {
   "name": "Alexia",
   "window": {
-    "start": "16 décembre 2025",
-    "end": "16 décembre 2026"
+    "start": "17 décembre 2025",
+    "end": "17 décembre 2026"
   },
   "stats": {
-    "visites_total": 7,
+    "visites_total": 8,
     "etabs_uniques": 7,
-    "economies_chf": 510
+    "economies_chf": 590
   },
   "visites": [
     {
@@ -17,7 +17,7 @@
       "etab_url_public": "https://www.bodypass.ch/etablissements/le-centre-geneve-by-charline/",
       "canton": "Genève",
       "visit_date_fr": "14 janvier 2026",
-      "saving_chf": 80
+      "saving_chf": 160
     },
     {
       "etab_name": "Signature B",
