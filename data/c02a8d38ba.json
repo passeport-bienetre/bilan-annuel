@@ -1,0 +1,41 @@
+{
+  "name": "Mireille",
+  "window": {
+    "start": "18 décembre 2025",
+    "end": "18 décembre 2026"
+  },
+  "stats": {
+    "visites_total": 3,
+    "etabs_uniques": 3,
+    "economies_chf": 198
+  },
+  "visites": [
+    {
+      "etab_name": "Serenityblue",
+      "etab_slug": "serenityblue",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/serenityblue.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/serenityblue/",
+      "canton": "Neuchâtel",
+      "visit_date_fr": "21 janvier 2026",
+      "saving_chf": 60
+    },
+    {
+      "etab_name": "COMME SUR UN NUAGE",
+      "etab_slug": "comme-sur-un-nuage",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/comme-sur-un-nuage.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/comme-sur-un-nuage/",
+      "canton": "Neuchâtel",
+      "visit_date_fr": "26 mai 2026",
+      "saving_chf": 70
+    },
+    {
+      "etab_name": "Eveil des Sens",
+      "etab_slug": "eveil-des-sens-3",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/eveil-des-sens-3.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/eveil-des-sens-3/",
+      "canton": "Neuchâtel",
+      "visit_date_fr": "1 septembre 2026",
+      "saving_chf": 68
+    }
+  ]
+}
