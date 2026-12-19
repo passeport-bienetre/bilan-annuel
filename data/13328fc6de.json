@@ -1,13 +1,13 @@
 {
   "name": "Sonia",
   "window": {
-    "start": "18 décembre 2025",
-    "end": "18 décembre 2026"
+    "start": "19 décembre 2025",
+    "end": "19 décembre 2026"
   },
   "stats": {
-    "visites_total": 2,
-    "etabs_uniques": 2,
-    "economies_chf": 195
+    "visites_total": 3,
+    "etabs_uniques": 3,
+    "economies_chf": 285
   },
   "visites": [
     {
@@ -27,6 +27,15 @@
       "canton": "Genève",
       "visit_date_fr": "18 septembre 2026",
       "saving_chf": 140
+    },
+    {
+      "etab_name": "Le Bal des Créateurs",
+      "etab_slug": "le-bal-des-createurs-3",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-bal-des-createurs-3.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/le-bal-des-createurs-3/",
+      "canton": "Genève",
+      "visit_date_fr": "18 décembre 2026",
+      "saving_chf": 90
     }
   ]
 }
