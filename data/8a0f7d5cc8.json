@@ -1,13 +1,13 @@
 {
   "name": "Rosanna",
   "window": {
-    "start": "19 décembre 2025",
-    "end": "19 décembre 2026"
+    "start": "20 décembre 2025",
+    "end": "20 décembre 2026"
   },
   "stats": {
-    "visites_total": 4,
-    "etabs_uniques": 4,
-    "economies_chf": 335
+    "visites_total": 5,
+    "etabs_uniques": 5,
+    "economies_chf": 435
   },
   "visites": [
     {
@@ -45,6 +45,15 @@
       "canton": "Genève",
       "visit_date_fr": "18 décembre 2026",
       "saving_chf": 80
+    },
+    {
+      "etab_name": "MAISON FLEURS DE COTON",
+      "etab_slug": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/_default.jpg",
+      "etab_url_public": null,
+      "canton": "Genève",
+      "visit_date_fr": "19 décembre 2026",
+      "saving_chf": 100
     }
   ]
 }
