@@ -1,13 +1,13 @@
 {
   "name": "Stéphane",
   "window": {
-    "start": "21 décembre 2025",
-    "end": "21 décembre 2026"
+    "start": "23 décembre 2025",
+    "end": "23 décembre 2026"
   },
   "stats": {
-    "visites_total": 7,
-    "etabs_uniques": 7,
-    "economies_chf": 585
+    "visites_total": 8,
+    "etabs_uniques": 8,
+    "economies_chf": 670
   },
   "visites": [
     {
@@ -72,6 +72,15 @@
       "canton": "Valais",
       "visit_date_fr": "29 septembre 2026",
       "saving_chf": 45
+    },
+    {
+      "etab_name": "EVERNESS <br>Hôtel & Resort",
+      "etab_slug": "everness-resort",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/everness-resort.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/everness-resort/",
+      "canton": "Vaud",
+      "visit_date_fr": "22 décembre 2026",
+      "saving_chf": 85
     }
   ]
 }
